@@ -1,0 +1,13 @@
+{
+  "notes": {
+    "MCP": "客户端先发现工具及参数结构，再发起调用。stdio 模式保留 stdout 给协议消息。",
+    "RAG": "先检索来源，再根据召回的证据作答。",
+    "向量索引": "更换嵌入模型后应检查已有向量是否需要重建。"
+  },
+  "attempts": [
+    {"id": "Q1", "topic": "MCP", "correct": false},
+    {"id": "Q2", "topic": "MCP", "correct": false},
+    {"id": "Q3", "topic": "RAG", "correct": true},
+    {"id": "Q4", "topic": "RAG", "correct": false}
+  ]
+}
